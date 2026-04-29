@@ -1,0 +1,31 @@
+.categories {
+  width: 100%;
+  margin-top: 50px;
+}
+
+.categories__links {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 50px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.categories--category {
+  cursor: pointer;
+  color: inherit;
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 10px 20px;
+  box-shadow: 3px 5px 10px gray;
+  transition: all 0.2s ease;
+}
+
+.categories--category:hover {
+  box-shadow: 3px 5px 20px gray;
+  transform: scale(1.5);
+}
